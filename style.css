@@ -427,7 +427,7 @@ form{
 
 /* ytvid css start */
 .ytvid{
-    background-image: url('../images/Banner_Oro.webp');
+    background-image: url('./Banner_Oro.webp');
     width: 100%;
     height: 450px;
     background-position: center;
@@ -545,7 +545,7 @@ form{
 
 /* Discount css start */
 .discount{
-    background-image: url('../images/home-3-img-5-paralax.jpg');
+    background-image: url('./home-3-img-5-paralax.jpg');
     width: 100%;
     height: 600px;
     background-position: center;
@@ -619,7 +619,7 @@ form{
 
 /* Insta css start */
 .insta{
-    background-image: url('../images/insta.jpg');
+    background-image: url('./insta.jpg');
     background-repeat: no-repeat;
     background-position: bottom right;
     /* background-size: cover; */
@@ -666,7 +666,7 @@ form{
 
 /* Footer css start */
 .foter{
-    background-image: url('../images/footter.jpg');
+    background-image: url('./footter.jpg');
     width: 100%;
     height:auto;
     background-position: center;
