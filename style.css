@@ -1,0 +1,955 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.icon1{
+    border-left: 1px solid rgb(92, 92, 92);
+    padding-left: 15px;
+    padding-right: 10px;
+    font-size: 12px;
+}
+
+.A{
+    border-left: 1px solid rgb(92, 92, 92);
+    padding-left: 15px;
+    padding-right: 15px; 
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.pad{
+    padding-bottom: 5px;
+}
+
+.logo h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+
+.B{
+    /* font-family: 'Courier New', Courier, monospace;   */
+    letter-spacing: 3px;
+    /* position: fixed; */
+}
+
+.c{
+    border-left: 1px solid rgb(154, 154, 154); 
+}
+
+.c a{
+    font-weight: 400;
+}
+
+
+.d{
+    border-bottom: 1px solid  rgb(154, 154, 154);
+    padding-bottom: 8px;
+    background-color: whitesmoke;
+    padding-top: 8px;
+    /* background-color: rgb(219, 219, 219); */
+}
+
+
+header{
+    background: transparent!important;
+    z-index: 9;
+    position: absolute;
+    width: 100%;
+}
+
+.icon2{
+    border-left: 1px solid rgb(154, 154, 154);
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+
+/* Slider css start */
+.fnt button{
+    border: none;
+    border: 1.5px solid #990000;
+    background-color: #990000;
+    color: whitesmoke;
+    padding: 10px 50px 10px 50px;
+    font-size: 15px;
+    margin-top:35px;
+    margin-bottom: 55px;
+    letter-spacing: 3px;
+}
+
+
+.fnt button:hover{
+    border: 1.5px solid #990000;
+    color: #990000;
+    background-color: transparent;
+    padding: 10px 50px 10px 50px;
+    font-size: 15px;
+}
+
+
+.fnt pre{
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: rgb(69, 69, 69);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.fnt h1{
+    font-size: 120px;
+    /* text-shadow: 3px 1px rgb(228, 228, 228); */
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.fnt h1:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 200px;
+    height: 1.5px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+
+.fnt h1 i{
+    color: #990000;
+    font-weight: 400;
+}
+
+.fnt p{
+    font-size: 20px;
+    /* text-shadow: 0.5px 0.5px rgb(255, 252, 252); */
+}
+
+#circ{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-color: black;
+}
+/* Slider css end */
+
+
+
+/* Service css start */
+.service{
+    text-align: center;
+    margin-top: 120px;
+    margin-bottom: 120px;
+}
+
+.service h4:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 50px;
+    height: 1px;
+    margin:15px auto;
+}
+
+
+.service h4{
+    font-size: 19px;
+}
+
+
+.service span:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 50px;
+    height: 1px;
+    margin: 15px auto;
+}
+
+
+.service img{
+    width: 72px;
+    height: 64px;
+    margin-bottom: 20px;
+}
+/* Service css end */
+
+
+
+/* Gold accessories css start */
+.gold2{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+.gold{
+    background-color: #fbf6f2;
+}
+
+
+.gold button{
+    background-color: #fbf6f2;
+    border: none;
+    color: #990000;
+    letter-spacing: 1px;
+    border-bottom: 1px solid  #990000;
+    margin-left: 100px;
+    margin-bottom: 100px;
+    font-style: italic;
+}
+
+
+.gold button:hover{
+    border-bottom: 1px solid  #990000;
+}
+
+
+.gold h2{
+    padding-top: 100px;
+    padding-left: 100px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.gold h2:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 100px;
+    height: 0.5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.gold h6{
+    padding-bottom: 20px;
+    padding-left: 100px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.gold p{
+    padding-bottom: 30px;
+    padding-top: 10px;
+    padding-left: 100px;
+    font-size: 18px;
+    font-weight: 350;
+}
+/* Gold accessories css end */
+
+
+
+/* Card1 css start */
+.colle pre{
+    padding-top: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: rgb(69, 69, 69);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.colle h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+
+.colle h2:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 150px;
+    height: 1.5px;
+    margin: 15px auto;
+    margin-top: 20px;
+}
+
+
+.colle p{
+    font-size: 18px;
+    color: rgb(90, 90, 90);
+    padding-bottom: 30px;
+}
+
+
+.crd1 img:hover{
+    border: 3px solid white;
+}
+
+
+.card1{
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.card1 h4{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    margin-bottom: 0!important;
+    margin-top: 5px;
+}
+
+.card1 p{
+    margin-top: 5px;
+}
+
+.card1 ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    font-size: 13px;
+    padding-top: 30px;
+    gap: 10px;
+    padding-left: 0;
+    margin-bottom: 0!important;
+}
+   
+
+.card1 button{
+    background-color:transparent;
+    letter-spacing: 1px;
+    border: none;
+    color: #990000;
+    border-bottom: 1px solid #990000;
+    margin-top: 10px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* Card1 css end */
+
+
+/* Form css start */
+.content h2{
+    padding: 100px 0px 0px 100px;
+}
+
+
+.content h2:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 110px;
+    height: 1.5px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.content p{
+    padding: 0px 0px 0px 100px;
+    font-size: 18px;
+    font-weight: 350;
+}
+
+
+form{
+    padding: 0px 0px 0px 100px;
+}
+
+
+#gp1{
+    margin-left: 30px;
+}
+
+
+.no{
+    padding-left: 0;
+    padding-right: 0;
+    /* background-image: url('../images/gold.jpg');
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+
+
+.Contact input{
+    border: none;
+    border-bottom: 1px solid black;
+    padding-bottom: 5px;
+    margin-top: 40px;
+    outline: none;
+    font-style: italic;
+    font-size: 15px;
+    background-color: transparent;
+}
+
+
+.contactbtn button{
+    border: 1px solid #990000;
+    letter-spacing: 3px;
+    margin: 50px 0px 100px 100px;
+    background-color: #990000;
+    color: white;
+    padding: 10px 50px 10px 50px;
+    font-size: 15px;
+}
+
+
+.contactbtn button:hover{
+    border: 1px solid #990000;
+    margin: 50px 0px 100px 100px;
+    background-color: transparent;
+    color: #990000;
+    padding: 10px 50px 10px 50px;
+    font-size: 15px;
+}
+/* Form css end */
+
+
+/* Second slider css start */
+.cont h5{
+    padding-bottom:20px;
+    font-style: italic;
+}
+
+
+.mar{
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+
+.cont p{
+    padding-bottom: 10px;
+}
+
+
+#cir{
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+/* Second slider css end */
+
+
+
+/* ytvid css start */
+.ytvid{
+    background-image: url('../images/Banner_Oro.webp');
+    width: 100%;
+    height: 450px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ytvid a i{
+    margin-top: 170px;
+    font-size: 20px;
+    color: #990000;
+    border: 1px solid #990000;
+    border-radius: 50%;
+    padding: 50px;
+}
+
+.ytvid a i:hover{
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;
+}
+/* ytvid css end */
+
+
+
+/* Card2 css start */
+.product{
+    padding-top: 80px;
+}
+
+.product pre{
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(69,69,69);
+}
+
+.product h2{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.product h2:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 150px;
+    height: 1.5px;
+    margin: 15px auto;
+    margin-top: 20px;
+}
+
+
+.product p{
+    font-size: 18px;
+    color: rgb(90, 90, 90);
+    padding-bottom: 30px;
+}
+
+
+.card2{
+    text-align: center;
+}
+
+.card2 h5{
+    letter-spacing: 1px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.card2 h5:hover{
+    color: #990000;
+}
+
+
+.card2 pre{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+    margin-bottom: 3px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    
+}
+
+.card2 pre:hover{
+    color: #990000;
+}
+
+.card2 p{
+    padding: 0;
+    margin: 5px;
+    letter-spacing: 1px;
+    font-size: 15px;
+    font-weight: 400;
+    padding-bottom: 80px;
+}
+
+.crd2 img:hover{
+    border: 3px solid white;
+}
+
+.card2 ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    color: #990000;
+    font-size: 13px;
+    margin: 0;
+    gap: 10px;
+    padding-left: 0;
+}
+/* Card2 css end */
+
+
+
+/* Discount css start */
+.discount{
+    background-image: url('../images/home-3-img-5-paralax.jpg');
+    width: 100%;
+    height: 600px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+.discon pre{
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+}
+
+
+.discon p{
+    font-size: 18px;
+    color: rgb(36, 35, 35);
+}
+
+
+.discon h2 i{
+    font-weight: 400;
+}
+
+
+.discon h2{
+    font-size: 32px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+
+
+.discon h2:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 160px;
+    text-align: center;
+    height: 1px;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.discon button{
+    border: 1px solid #990000;
+    letter-spacing: 3px;
+    margin: 30px 0px 0px 0px;
+    background-color: #990000;
+    color: white;
+    padding: 15px 50px 15px 50px;
+    font-size: 13px;
+    /* margin-left: 200px; */
+}
+
+
+.discon button:hover{
+    border: 1px solid #990000;
+    color: #990000;
+    background-color: transparent;
+    padding: 15px 50px 15px 50px;
+    font-size: 13px;
+}
+/* Discount css end */
+
+
+
+/* Insta css start */
+.insta{
+    background-image: url('../images/insta.jpg');
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    /* background-size: cover; */
+    width: 100%;
+    height: 500px;
+}
+
+
+.instacon{
+    margin-top: 80px;
+    padding-top: 80px;
+}
+.instacon pre{
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(36, 35, 35);
+}
+
+
+.instacon h1{
+    font-size: 45px;
+    letter-spacing: -1px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+}
+
+.instacon h1:after{
+    background-color: rgb(12, 12, 12);
+    content: "";
+    display: block;
+    width: 150px;
+    height: 1.5px;
+    margin: 20px auto;
+    margin-top: 20px;
+}
+
+
+.insta h1 i{
+    font-weight: 500;
+}
+/* Insta css end */
+
+
+/* Footer css start */
+.foter{
+    background-image: url('../images/footter.jpg');
+    width: 100%;
+    height:auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ftr{
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+.ftr h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+
+#ftricon{
+    display: flex;
+    justify-content: start;
+    font-size: 11px;
+    margin-top: 40px;
+}
+
+
+#ftricon li{
+    border-right: 1px solid white;
+    color: white;
+    list-style: none;
+    padding-top: 0;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+#ftricon li:hover{
+    color:  rgb(158, 158, 158);
+}
+
+.ftr h4{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.ftr h4::after{
+    background-color: rgb(155, 155, 155);
+    content: "";
+    display: block;
+    width: 60px;
+    height: 0.5px;
+    margin-top: 25px;
+}
+
+.ftr p{
+    padding-top: 16px;
+    color:  rgb(155, 155, 155);
+    font-size: 15px;
+}
+
+
+#ftrp{
+    padding-top: 25px;
+}
+
+
+.ftr ul{
+    list-style: none;
+    padding-left: 0%;
+    color: rgb(155, 155, 155);
+    font-size: 15px;
+}
+
+.ftr ul li{
+    padding-top: 15px;
+}
+
+.ftr ul li:hover{
+    color: rgb(195, 195, 195);
+}
+
+
+.ftr input{
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    border-bottom: 1px solid white;
+    width: 75%;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+
+.ftr button{
+    border: 1px solid #990000;
+    background-color: #990000;
+    color: white;
+    letter-spacing: 3px;
+    font-size: 11px;
+    padding: 10px 35px 10px 35px;
+    margin-top: 30px;
+}
+
+.ftr button:hover{
+    background-color: white;
+    color: #990000;
+    border: 1px solid #990000;
+}
+
+.lastr{
+    border-top: 0.5px solid rgb(110, 110, 110);
+    padding-top: 20px;
+}
+
+.last h6{
+    font-size: 10px;
+    color: rgb(155, 155, 155);
+    letter-spacing: 3px;
+    padding-bottom: 15px;
+}
+/* Footer css end */
+
+
+@media  screen and (max-width:768px) {
+    .pad{
+        text-align: center;
+    }
+
+    .service{
+        margin-bottom: 20px;
+        margin-top: 50px;
+    }
+
+    .ser{
+        margin-bottom: 50px;
+    }
+
+    .icon2{
+        padding-top: 0px;
+        margin-bottom: 50px;
+    }
+
+    .ftr{
+        margin-bottom: 0;
+        text-align: center;
+    }
+    
+    #ftricon{
+        padding: 0%;
+    }
+
+    #ftricon li{
+        text-align: center;
+        margin: auto;
+        border: none;
+        border-left: 1px solid white;
+        border-right: 1px solid white;
+    }
+
+    .ftr button{
+        margin-bottom: 80px;
+    }
+    
+    .ftr h4::after{
+        margin: auto;
+        margin-top: 15px;
+    }
+
+    .form1{
+        text-align: center;
+    }
+
+    .content p{
+        padding-left: 0%;
+    }
+
+    .content h2{
+        padding-left: 0%;
+    }
+
+    form{
+        padding-left: 0%;
+    }
+
+    .contactbtn button{
+        margin-left: 0%;
+    }
+
+    .content h2::after{
+        margin: auto;
+        margin-top: 15px;
+    }
+
+    .card1{
+        margin-bottom: 30px;
+    }
+
+    .gold{
+        text-align: center;
+    }
+
+    .gold h2{
+        padding-left: 0%;
+    }
+   
+
+    .gold h2::after{
+        margin: auto;
+        margin-top: 10px;
+    }
+
+    .gold p{
+        padding-left: 0%;
+    }
+
+    .gold h6{
+        padding-left: 0;
+    }
+
+    .gold button{
+        margin-left: 0;
+    }
+
+    .fnt button{
+        font-size: 5px;
+        padding: 3px;
+        margin: 0px;
+    }
+
+    .fnt p{
+        font-size: 5px;
+        padding: 0px !important;
+        margin: 0px;
+    }
+
+    .fnt pre{
+        font-size: 5px;
+        padding: 0px;
+        margin: 0px;
+    }
+    .fnt h1{
+        font-size: 10px;
+        padding: 0px;
+        margin: 0px;
+    }
+
+    .fnt h1:after{
+        display: none;
+    }
+}
+
+
+/* @media screen and (max-width:992px){
+
+   .hdr{
+        text-align: center;
+    }
+} */
+
+.hidden {
+    display: none;
+  }
+.btn {
+    cursor: pointer;
+    position: relative;
+    width: 28px;
+  }
+  .bar {
+    position: relative;
+    display: block;
+    width: 28px;
+    height: 3px;
+    margin-bottom: 5px;
+    border: solid 2px;
+    border-radius: 4px;
+    background-color: white;
+    transition: all 1s;
+  }
+  .bar:nth-child(3) {
+    width: 17px;
+    float: right;
+    margin: 0px;
+  }
+
